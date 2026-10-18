@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Kimi Work</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">Kimi Work</span>
+            </div>
+            <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <div class="sidebar-search">
+            <input type="text" id="searchInput" placeholder="Buscar en el manual..." autocomplete="off">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#introduccion" class="active">Introducción</a></li>
+            <li><a href="#que-es">¿Qué es Kimi Work?</a></li>
+            <li><a href="#interfaz">Interfaz y Navegación</a></li>
+            <li><a href="#herramientas">Herramientas Principales</a></li>
+            <li><a href="#memoria">Sistema de Memoria</a></li>
+            <li><a href="#sesiones">Sesiones y Persistencia</a></li>
+            <li><a href="#skills">Skills (Habilidades)</a></li>
+            <li><a href="#blueprint">Blueprint: Automatizaciones</a></li>
+            <li><a href="#widgets">Widgets y Dashboards</a></li>
+            <li><a href="#plugins">Plugins</a></li>
+            <li><a href="#agentes">Agentes y Subagentes</a></li>
+            <li><a href="#python">Entorno Python</a></li>
+            <li><a href="#seguridad">Seguridad y Privacidad</a></li>
+            <li><a href="#tips">Consejos y Buenas Prácticas</a></li>
+            <li><a href="#glosario">Glosario</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <p>v1.0 &middot; 2026</p>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Header -->
+        <header class="content-header">
+            <h1>Manual de Kimi Work</h1>
+            <p class="subtitle">Guía completa para aprovechar al máximo tu agente de IA local</p>
+        </header>
+
+        <!-- Section: Introducción -->
+        <section id="introduccion" class="section">
+            <div class="section-badge">Comienza aquí</div>
+            <h2>Introducción</h2>
+            <p class="lead">
+                Bienvenido al <strong>Manual de Kimi Work</strong>. Esta guía te ayudará a comprender 
+                todas las funcionalidades de tu agente de IA local, desde conceptos básicos hasta 
+                flujos de trabajo avanzados con automatizaciones, widgets y plugins.
+            </p>
+            <div class="info-box">
+                <div class="info-box-icon">💡</div>
+                <div>
+                    <strong>¿Para quién es este manual?</strong>
+                    <p>Para cualquier usuario que quiera dominar Kimi Work, ya sea para trabajo personal, 
+                    desarrollo de software, análisis de datos o automatización de tareas repetitivas.</p>
+                </div>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Rápido</h3>
+                    <p>Aprende los conceptos esenciales en minutos y empieza a trabajar de inmediato.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Práctico</h3>
+                    <p>Ejemplos reales y casos de uso que puedes aplicar inmediatamente.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Completo</h3>
+                    <p>Cubre desde lo básico hasta funcionalidades avanzadas como Blueprint y Skills.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: ¿Qué es Kimi Work? -->
+        <section id="que-es" class="section">
+            <div class="section-badge">Fundamentos</div>
+            <h2>¿Qué es Kimi Work?</h2>
+            <p class="lead">
+                <strong>Kimi Work</strong> es un entorno de ejecución local de propósito general para 
+                agentes de IA persistentes, desarrollado por Moonshot AI. A diferencia de un chatbot 
+                tradicional, Kimi Work está diseñado para realizar trabajo útil a lo largo del tiempo, 
+                manteniendo estado, memoria y capacidad de ejecutar código y automatizaciones.
+            </p>
+
+            <h3>Características principales</h3>
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Característica</th>
+                            <th>Chatbot tradicional</th>
+                            <th>Kimi Work</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Persistencia</strong></td>
+                            <td>Conversación aislada</td>
+                            <td>Memoria a largo plazo, sesiones recuperables</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Ejecución de código</strong></td>
+                            <td>Solo texto</td>
+                            <td>Python, Bash, JavaScript en entorno local</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Automatización</strong></td>
+                            <td>No disponible</td>
+                            <td>Tareas programadas con Blueprint</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Plugins</strong></td>
+                            <td>Integraciones limitadas</td>
+                            <td>Sistema extensible con Skills y MCP</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Widgets visuales</strong></td>
+                            <td>No disponible</td>
+                            <td>Dashboards interactivos con HTML</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>Arquitectura de Kimi Work</h3>
+            <div class="architecture-diagram">
+                <div class="arch-layer arch-core">
+                    <div class="arch-label">Núcleo</div>
+                    <div class="arch-items">
+                        <span class="arch-item">Runtime Python</span>
+                        <span class="arch-item">Shell Bash</span>
+                        <span class="arch-item">Memoria Vectorial</span>
+                    </div>
+                </div>
+                <div class="arch-arrow">▼</div>
+                <div class="arch-layer arch-services">
+                    <div class="arch-label">Servicios</div>
+                    <div class="arch-items">
+                        <span class="arch-item">Blueprint Automation</span>
+                        <span class="arch-item">Widgets</span>
+                        <span class="arch-item">Canvas/Dashboard</span>
+                    </div>
+                </div>
+                <div class="arch-arrow">▼</div>
+                <div class="arch-layer arch-extensions">
+                    <div class="arch-label">Extensiones</div>
+                    <div class="arch-items">
+                        <span class="arch-item">Skills</span>
+                        <span class="arch-item">Plugins MCP</span>
+                        <span class="arch-item">Automatizaciones</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Interfaz y Navegación -->
+        <section id="interfaz" class="section">
+            <div class="section-badge">Interfaz</div>
+            <h2>Interfaz y Navegación</h2>
+            <p class="lead">
+                La interfaz de Kimi Work está diseñada para ser funcional y directa. Combina 
+                una conversación natural con herramientas de ejecución y paneles de visualización.
+            </p>
+
+            <h3>Componentes de la interfaz</h3>
+            <div class="components-grid">
+                <div class="component-card">
+                    <div class="component-header">
+                        <span class="component-number">01</span>
+                        <h4>Panel de conversación</h4>
+                    </div>
+                    <p>Área principal donde interactúas con el agente. Soporta texto, código, 
+                    resultados de herramientas y referencias a archivos.</p>
+                </div>
+                <div class="component-card">
+                    <div class="component-header">
+                        <span class="component-number">02</span>
+                        <h4>Barra de herramientas</h4>
+                    </div>
+                    <p>Acceso rápido a funciones como subir archivos, ejecutar código, 
+                    crear automatizaciones o acceder al dashboard.</p>
+                </div>
+                <div class="component-card">
+                    <div class="component-header">
+                        <span class="component-number">03</span>
+                        <h4>Panel lateral</h4>
+                    </div>
+                    <p>Muestra memoria, sesiones activas, skills disponibles, 
+                    automatizaciones configuradas y widgets del dashboard.</p>
+                </div>
+                <div class="component-card">
+                    <div class="component-header">
+                        <span class="component-number">04</span>
+                        <h4>Área de trabajo</h4>
+                    </div>
+                    <p>Espacio donde se crean y editan archivos. Todo se guarda en el directorio 
+                    de trabajo actual: <code>C:\Users\IGD\Dropbox\Copias de seguridad\Codex</code></p>
+                </div>
+            </div>
+
+            <h3>Navegación por teclado</h3>
+            <div class="keyboard-shortcuts">
+                <div class="shortcut">
+                    <kbd>Ctrl</kbd> + <kbd>Enter</kbd>
+                    <span>Enviar mensaje</span>
+                </div>
+                <div class="shortcut">
+                    <kbd>Shift</kbd> + <kbd>Enter</kbd>
+                    <span>Nueva línea</span>
+                </div>
+                <div class="shortcut">
+                    <kbd>Escape</kbd>
+                    <span>Cancelar acción</span>
+                </div>
+                <div class="shortcut">
+                    <kbd>↑</kbd> / <kbd>↓</kbd>
+                    <span>Historial de mensajes</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Herramientas Principales -->
+        <section id="herramientas" class="section">
+            <div class="section-badge">Herramientas</div>
+            <h2>Herramientas Principales</h2>
+            <p class="lead">
+                Kimi Work dispone de un conjunto de herramientas integradas para ejecutar código, 
+                manipular archivos, buscar información y crear automatizaciones.
+            </p>
+
+            <div class="tools-accordion">
+                <div class="tool-item">
+                    <button class="tool-header" aria-expanded="false">
+                        <span class="tool-icon">🐍</span>
+                        <span class="tool-name">Bash / Shell</span>
+                        <span class="tool-chevron">›</span>
+                    </button>
+                    <div class="tool-body">
+                        <p>Ejecuta comandos de shell con semántica completa: pipes, redirecciones, 
+                        variables de entorno y control de flujo (if, for, while).</p>
+                        <div class="code-block">
+                            <div class="code-header">
+                                <span>Ejemplo</span>
+                                <button class="copy-btn">Copiar</button>
+                            </div>
+                            <pre><code># Listar archivos y filtrar
+ls -la | grep ".txt"
+
+# Crear directorio y archivo
+mkdir proyecto && cd proyecto && touch README.md</code></pre>
+                        </div>
+                        <div class="tool-tags">
+                            <span class="tag">Timeout: 60s (300s max)</span>
+                            <span class="tag">Persistencia: No</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-item">
+                    <button class="tool-header" aria-expanded="false">
+                        <span class="tool-icon">📝</span>
+                        <span class="tool-name">Read / ReadMediaFile</span>
+                        <span class="tool-chevron">›</span>
+                    </button>
+                    <div class="tool-body">
+                        <p>Lectura de archivos de texto (Read) e imágenes/videos (ReadMediaFile). 
+                        Soporta paginación para archivos grandes y regiones para imágenes.</p>
+                        <div class="tool-specs">
+                            <div class="spec"><strong>Texto:</strong> Hasta 1000 líneas o 100 KB</div>
+                            <div class="spec"><strong>Imágenes:</strong> Hasta 100 MB</div>
+                            <div class="spec"><strong>PDF:</strong> Máx 20 páginas por llamada</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-item">
+                    <button class="tool-header" aria-expanded="false">
+                        <span class="tool-icon">✏️</span>
+                        <span class="tool-name">Edit / Write</span>
+                        <span class="tool-chevron">›</span>
+                    </button>
+                    <div class="tool-body">
+                        <p><strong>Edit</strong> realiza reemplazos incrementales en archivos existentes. 
+                        <strong>Write</strong> crea o sobrescribe archivos completos. Edit es obligatorio 
+                        para cambios pequeños; Write solo para archivos nuevos o reemplazo total.</p>
+                        <div class="warning-box">
+                            <strong>Importante:</strong> Siempre usa Edit para cambios incrementales. 
+                            Write está prohibido para ediciones menores.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-item">
+                    <button class="tool-header" aria-expanded="false">
+                        <span class="tool-icon">🔍</span>
+                        <span class="tool-name">Grep / Glob</span>
+                        <span class="tool-chevron">›</span>
+                    </button>
+                    <div class="tool-body">
+                        <p><strong>Grep</strong> busca contenido en archivos usando regex (ripgrep). 
+                        <strong>Glob</strong> encuentra archivos por patrón. Ambos respetan 
+                        <code>.gitignore</code> por defecto.</p>
+                        <div class="code-block">
+                            <div class="code-header">
+                                <span>Patrones útiles</span>
+                            </div>
+                            <pre><code>*.ts           → Todos los archivos TypeScript
+src/**/*.ts    → TypeScript en src/ recursivamente
+*.{ts,tsx}     → TypeScript y TSX
+{src,test}/**/*.ts → TypeScript en src/ o test/</code></pre>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tool-item">
+                    <button class="tool-header" aria-expanded="false">
+                        <span class="tool-icon">🌐</span>
+                        <span class="tool-name">Web Search / Fetch</span>
+                        <span class="tool-chevron">›</span>
+                    </button>
+                    <div class="tool-body">
+                        <p>Búsqueda web en tiempo real y extracción de contenido de URLs. 
+                        Útil para verificar información actualizada, documentación técnica 
+                        o noticias recientes.</p>
+                        <div class="tool-tags">
+                            <span class="tag">Filtros: sitio, fecha</span>
+                            <span class="tag">Límite: 20 resultados</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Sistema de Memoria -->
+        <section id="memoria" class="section">
+            <div class="section-badge">Memoria</div>
+            <h2>Sistema de Memoria</h2>
+            <p class="lead">
+                Kimi Work mantiene <strong>dos tipos de memoria</strong> para recordar información 
+                entre conversaciones y sesiones, permitiendo un trabajo continuo y contextual.
+            </p>
+
+            <div class="memory-types">
+                <div class="memory-card">
+                    <div class="memory-icon">📄</div>
+                    <h3>Memoria a Largo Plazo</h3>
+                    <p class="memory-desc">Archivos markdown almacenados en el directorio de memoria del agente.</p>
+                    <ul class="memory-features">
+                        <li>Persistente entre reinicios</li>
+                        <li>Escrita y leída por el agente</li>
+                        <li>Formato markdown estructurado</li>
+                        <li>Referenciable como <code>path:line</code></li>
+                    </ul>
+                    <div class="memory-example">
+                        <strong>Ejemplo de uso:</strong>
+                        <p>"Recuerda que prefiero código en español con comentarios detallados." 
+                        → El agente guarda esto en memoria y lo aplica en futuras tareas.</p>
+                    </div>
+                </div>
+                <div class="memory-card">
+                    <div class="memory-icon">⚡</div>
+                    <h3>Memoria a Corto Plazo</h3>
+                    <p class="memory-desc">Índice vectorial de los turnos de la sesión actual.</p>
+                    <ul class="memory-features">
+                        <li>Busca turnos recientes comprimidos</li>
+                        <li>Mantiene contexto conversacional</li>
+                        <li>Los turnos antiguos pueden comprimirse</li>
+                        <li>Recuperable en la misma sesión</li>
+                    </ul>
+                    <div class="memory-example">
+                        <strong>Funcionamiento:</strong>
+                        <p>La sesión almacena cada intercambio. Puedes referirte a "lo que pedí 
+                        hace 5 mensajes" y el agente puede recuperarlo del índice vectorial.</p>
+                    </div>
+                </div>
+            </div>
+
+            <h3>¿Cómo gestionar la memoria?</h3>
+            <div class="steps-list">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Solicita recordatorios</h4>
+                        <p>Di explícitamente "recuerda esto" o "guárdalo en memoria" para 
+                        que el agente persista la información.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Revisa periódicamente</h4>
+                        <p>Pide al agente que muestre tu memoria para verificar qué información 
+                        tiene almacenada sobre ti y tus preferencias.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Limpia lo obsoleto</h4>
+                        <p>Si la memoria contiene información desactualizada, solicita su 
+                        actualización o eliminación.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Sesiones -->
+        <section id="sesiones" class="section">
+            <div class="section-badge">Persistencia</div>
+            <h2>Sesiones y Persistencia</h2>
+            <p class="lead">
+                Las <strong>sesiones</strong> son conversaciones almacenadas en disco que pueden 
+                reanudarse tras reinicios del sistema. Esto permite proyectos de larga duración 
+                sin perder contexto.
+            </p>
+
+            <h3>Ciclo de vida de una sesión</h3>
+            <div class="lifecycle">
+                <div class="lifecycle-step">
+                    <div class="lifecycle-dot active"></div>
+                    <div class="lifecycle-label">
+                        <strong>Inicio</strong>
+                        <span>El usuario inicia una conversación o se reanuda una existente.</span>
+                    </div>
+                </div>
+                <div class="lifecycle-line"></div>
+                <div class="lifecycle-step">
+                    <div class="lifecycle-dot active"></div>
+                    <div class="lifecycle-label">
+                        <strong>Trabajo</strong>
+                        <span>El agente ejecuta tareas, crea archivos y acumula contexto.</span>
+                    </div>
+                </div>
+                <div class="lifecycle-line"></div>
+                <div class="lifecycle-step">
+                    <div class="lifecycle-dot active"></div>
+                    <div class="lifecycle-label">
+                        <strong>Pausa / Cierre</strong>
+                        <span>La sesión se guarda en disco automáticamente.</span>
+                    </div>
+                </div>
+                <div class="lifecycle-line"></div>
+                <div class="lifecycle-step">
+                    <div class="lifecycle-dot"></div>
+                    <div class="lifecycle-label">
+                        <strong>Reanudación</strong>
+                        <span>Al volver, el agente recupera el contexto y continúa el trabajo.</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Activadores de sesiones</h3>
+            <p>Una sesión puede iniciarse de dos maneras:</p>
+            <div class="trigger-types">
+                <div class="trigger-card">
+                    <div class="trigger-badge">Usuario</div>
+                    <h4>Iniciada por el usuario</h4>
+                    <p>Tú escribes un mensaje o reanudas una conversación anterior. 
+                    El agente responde según el contexto acumulado.</p>
+                </div>
+                <div class="trigger-card">
+                    <div class="trigger-badge">Sistema</div>
+                    <h4>Activada por tarea programada</h4>
+                    <p>Una automatización Blueprint se ejecuta según su cronograma. 
+                    El agente realiza el trabajo configurado y notifica si es necesario.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Skills -->
+        <section id="skills" class="section">
+            <div class="section-badge">Extensibilidad</div>
+            <h2>Skills (Habilidades)</h2>
+            <p class="lead">
+                Las <strong>Skills</strong> son procedimientos reutilizables escritos en archivos 
+                <code>SKILL.md</code> que extienden las capacidades del agente. Pueden ser 
+                preinstaladas, de plugins o creadas por el usuario.
+            </p>
+
+            <h3>¿Cómo funcionan las Skills?</h3>
+            <div class="how-it-works">
+                <div class="hiw-step">
+                    <div class="hiw-icon">1</div>
+                    <p>El sistema detecta si una skill aplica a tu solicitud comparando 
+                    descripciones y palabras clave.</p>
+                </div>
+                <div class="hiw-arrow">→</div>
+                <div class="hiw-step">
+                    <div class="hiw-icon">2</div>
+                    <p>La skill se carga dinámicamente, proporcionando instrucciones 
+                    específicas al agente.</p>
+                </div>
+                <div class="hiw-arrow">→</div>
+                <div class="hiw-step">
+                    <div class="hiw-icon">3</div>
+                    <p>El agente sigue el procedimiento de la skill para completar 
+                    la tarea con calidad consistente.</p>
+                </div>
+            </div>
+
+            <h3>Tipos de Skills disponibles</h3>
+            <div class="skills-categories">
+                <div class="skill-category">
+                    <h4>📊 Análisis y Visualización</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">seaborn-visualization</span>
+                        <span class="skill-tag">xlsx</span>
+                        <span class="skill-tag">pdf</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>🌐 Datos y Finanzas</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">yahoo_finance</span>
+                        <span class="skill-tag">world_bank_open_data</span>
+                        <span class="skill-tag">imf</span>
+                        <span class="skill-tag">sec_edgar</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>🎨 Diseño y Presentaciones</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">kimi-slides</span>
+                        <span class="skill-tag">kimi-design-skill</span>
+                        <span class="skill-tag">image_generation</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>⚙️ Automatización</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">automation</span>
+                        <span class="skill-tag">widget</span>
+                        <span class="skill-tag">canvas</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>📝 Contenido y Marketing</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">copywriting</span>
+                        <span class="skill-tag">ad-creative</span>
+                        <span class="skill-tag">seo-audit</span>
+                        <span class="skill-tag">campaign-plan</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>🔬 Investigación</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">scholar</span>
+                        <span class="skill-tag">kimi-webbridge</span>
+                        <span class="skill-tag">content-research-writer</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Crear una Skill personalizada</h3>
+            <div class="code-block">
+                <div class="code-header">
+                    <span>Estructura de un SKILL.md</span>
+                </div>
+                <pre><code># Mi Skill Personalizada
+
+## Descripción
+Breve descripción de lo que hace la skill y cuándo usarla.
+
+## Instrucciones
+1. Paso detallado para completar la tarea
+2. Otro paso con requisitos específicos
+3. Formato de salida esperado
+
+## Parámetros
+- `$NOMBRE`: Nombre del usuario o proyecto
+- `$RUTA`: Directorio de trabajo
+
+## Ejemplos
+### Ejemplo 1: Caso básico
+Entrada: "Haz X"
+Salida esperada: "Y"
+
+## Notas
+- Restricciones o advertencias importantes
+- Casos edge que requieren atención especial</code></pre>
+            </div>
+        </section>
+
+        <!-- Section: Blueprint -->
+        <section id="blueprint" class="section">
+            <div class="section-badge">Automatización</div>
+            <h2>Blueprint: Automatizaciones</h2>
+            <p class="lead">
+                <strong>Blueprint</strong> es el sistema de automatización de Kimi Work. Permite 
+                programar tareas recurrentes, crear widgets interactivos y establecer flujos 
+                de trabajo que se ejecutan sin intervención manual.
+            </p>
+
+            <h3>Componentes de Blueprint</h3>
+            <div class="blueprint-components">
+                <div class="bp-component">
+                    <div class="bp-icon">⚙️</div>
+                    <h4>Automation</h4>
+                    <p>Tarea programable con disparadores (manual, cron, intervalo, condición) 
+                    y ejecución (agente o código Python).</p>
+                    <div class="bp-types">
+                        <span class="bp-type cron">Cron job</span>
+                        <span class="bp-type widget">Widget task</span>
+                    </div>
+                </div>
+                <div class="bp-component">
+                    <div class="bp-icon">🧩</div>
+                    <h4>Widget</h4>
+                    <p>Componente visual HTML interactivo que muestra datos y acepta entradas del usuario.</p>
+                    <div class="bp-types">
+                        <span class="bp-type">Slots de datos</span>
+                        <span class="bp-type">Eventos submit</span>
+                    </div>
+                </div>
+                <div class="bp-component">
+                    <div class="bp-icon">🔗</div>
+                    <h4>Binding</h4>
+                    <p>Conexión entre una Automation y un Widget. Los resultados de la tarea 
+                    alimentan los datos del widget.</p>
+                </div>
+                <div class="bp-component">
+                    <div class="bp-icon">📋</div>
+                    <h4>Canvas (Dashboard)</h4>
+                    <p>Superficie de visualización donde se colocan y organizan los widgets 
+                    en un layout de cuadrícula.</p>
+                </div>
+            </div>
+
+            <h3>Tipos de disparadores (Triggers)</h3>
+            <div class="triggers-grid">
+                <div class="trigger-type">
+                    <div class="trigger-icon">👆</div>
+                    <h4>Manual</h4>
+                    <p>Se ejecuta cuando el usuario lo solicita explícitamente.</p>
+                </div>
+                <div class="trigger-type">
+                    <div class="trigger-icon">📅</div>
+                    <h4>Schedule (Cron)</h4>
+                    <p>Programación basada en expresiones cron. Ej: <code>0 9 * * *</code> (todos los días a las 9:00).</p>
+                    <div class="cron-tip">
+                        <strong>Consejo:</strong> Evita minutos 0 y 30. Usa 7-23 o 37-53 
+                        para reducir congestión.
+                    </div>
+                </div>
+                <div class="trigger-type">
+                    <div class="trigger-icon">⏱️</div>
+                    <h4>Interval</h4>
+                    <p>Se repite cada cierto tiempo: <code>15m</code>, <code>1h</code>, <code>1d</code>.</p>
+                </div>
+                <div class="trigger-type">
+                    <div class="trigger-icon">🔔</div>
+                    <h4>Condition</h4>
+                    <p>Se activa cuando una condición en un archivo o recurso se cumple.</p>
+                </div>
+            </div>
+
+            <h3>Límites comerciales</h3>
+            <div class="limits-table-wrapper">
+                <table class="limits-table">
+                    <thead>
+                        <tr>
+                            <th>Tipo</th>
+                            <th>Límite</th>
+                            <th>Descripción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Cron jobs</td>
+                            <td>2 activos</td>
+                            <td>Automatizaciones con ejecución local_conversation</td>
+                        </tr>
+                        <tr>
+                            <td>Widget tasks</td>
+                            <td>2 activos</td>
+                            <td>Cualquier otra automatización (background, Python, notificaciones)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Section: Widgets -->
+        <section id="widgets" class="section">
+            <div class="section-badge">Visualización</div>
+            <h2>Widgets y Dashboards</h2>
+            <p class="lead">
+                Los <strong>Widgets</strong> son componentes HTML interactivos que muestran 
+                información de forma visual. Se organizan en <strong>Dashboards (Canvas)</strong>, 
+                creando paneles de control personalizados.
+            </p>
+
+            <h3>Tipos de Widgets</h3>
+            <div class="widget-types">
+                <div class="widget-type-card">
+                    <div class="widget-preview metric">
+                        <div class="widget-metric-value">42.5%</div>
+                        <div class="widget-metric-label">Crecimiento</div>
+                    </div>
+                    <h4>Métricas</h4>
+                    <p>Números clave con indicadores de tendencia y estados.</p>
+                </div>
+                <div class="widget-type-card">
+                    <div class="widget-preview chart">
+                        <div class="chart-bars">
+                            <div class="chart-bar" style="height:40%"></div>
+                            <div class="chart-bar" style="height:70%"></div>
+                            <div class="chart-bar" style="height:55%"></div>
+                            <div class="chart-bar" style="height:90%"></div>
+                        </div>
+                    </div>
+                    <h4>Gráficos</h4>
+                    <p>Visualizaciones de datos con Chart.js o D3.js.</p>
+                </div>
+                <div class="widget-type-card">
+                    <div class="widget-preview list">
+                        <div class="list-item">✓ Tarea completada</div>
+                        <div class="list-item">○ Tarea pendiente</div>
+                        <div class="list-item">○ Otra tarea</div>
+                    </div>
+                    <h4>Listas y Tablas</h4>
+                    <p>Datos tabulares con ordenación y filtrado.</p>
+                </div>
+                <div class="widget-type-card">
+                    <div class="widget-preview form">
+                        <div class="form-field"></div>
+                        <div class="form-field"></div>
+                        <div class="form-btn">Enviar</div>
+                    </div>
+                    <h4>Formularios</h4>
+                    <p>Entradas de usuario que disparan automatizaciones.</p>
+                </div>
+            </div>
+
+            <h3>Ciclo de vida de un Widget</h3>
+            <div class="widget-lifecycle">
+                <div class="wl-step">
+                    <div class="wl-badge">1</div>
+                    <h4>Crear</h4>
+                    <p>Definir contratos de slots (datos) y eventos (interacciones).</p>
+                </div>
+                <div class="wl-arrow">→</div>
+                <div class="wl-step">
+                    <div class="wl-badge">2</div>
+                    <h4>HTML</h4>
+                    <p>Escribir <code>index.html</code> responsive en el workspace del widget.</p>
+                </div>
+                <div class="wl-arrow">→</div>
+                <div class="wl-step">
+                    <div class="wl-badge">3</div>
+                    <h4>Binding</h4>
+                    <p>Conectar una Automation que alimente los datos del widget.</p>
+                </div>
+                <div class="wl-arrow">→</div>
+                <div class="wl-step">
+                    <div class="wl-badge">4</div>
+                    <h4>Dashboard</h4>
+                    <p>Colocar el widget en un Canvas con posición y tamaño.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Plugins -->
+        <section id="plugins" class="section">
+            <div class="section-badge">Extensiones</div>
+            <h2>Plugins</h2>
+            <p class="lead">
+                Los <strong>Plugins</strong> son paquetes instalados que añaden Skills, herramientas 
+                MCP (Model Context Protocol) y guías de inicio de sesión al agente. Son la principal 
+                forma de extender las capacidades de Kimi Work.
+            </p>
+
+            <h3>Estructura de un Plugin</h3>
+            <div class="plugin-structure">
+                <div class="ps-folder">
+                    <div class="ps-folder-icon">📁</div>
+                    <div class="ps-folder-name">mi-plugin/</div>
+                    <div class="ps-contents">
+                        <div class="ps-item">
+                            <span class="ps-icon">📄</span>
+                            <span>SKILL.md</span>
+                            <span class="ps-desc">Procedimiento reutilizable</span>
+                        </div>
+                        <div class="ps-item">
+                            <span class="ps-icon">🔧</span>
+                            <span>MCP Server</span>
+                            <span class="ps-desc">Herramientas adicionales</span>
+                        </div>
+                        <div class="ps-item">
+                            <span class="ps-icon">💡</span>
+                            <span>Session Start</span>
+                            <span class="ps-desc">Guía de contexto inicial</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Plugins financieros destacados</h3>
+            <div class="finance-plugins">
+                <div class="fin-plugin">
+                    <div class="fin-icon">🇨🇳</div>
+                    <h4>Mercados Chinos</h4>
+                    <p><strong>iFinD, Wind, Gildata</strong> — Datos de A-shares y H-shares. 
+                    Prioridad: iFinD → Wind → Gildata.</p>
+                </div>
+                <div class="fin-plugin">
+                    <div class="fin-icon">🇺🇸</div>
+                    <h4>Mercados EE.UU.</h4>
+                    <p><strong>S&P Market Intelligence, Gildata, SEC EDGAR</strong> — Filings, 
+                    métricas financieras e holdings institucionales.</p>
+                </div>
+                <div class="fin-plugin">
+                    <div class="fin-icon">🌍</div>
+                    <h4>Macroeconómico Global</h4>
+                    <p><strong>IMF WEO, World Bank Open Data</strong> — PIB, inflación, 
+                    deuda, comercio internacional para 190+ países.</p>
+                </div>
+                <div class="fin-plugin">
+                    <div class="fin-icon">📈</div>
+                    <h4>Datos Generales</h4>
+                    <p><strong>Yahoo Finance</strong> — Precios, métricas, dividendos y 
+                    datos de balance para cualquier ticker.</p>
+                </div>
+            </div>
+
+            <div class="info-box warning">
+                <div class="info-box-icon">⚠️</div>
+                <div>
+                    <strong>Regla de citación obligatoria</strong>
+                    <p>Toda cifra o dato de fuentes profesionales debe incluir atribución inmediata: 
+                    <code>[Source: {plugin} — {dataset}, as of {date}]</code>. Nunca inventes 
+                    fuentes o fechas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Agentes -->
+        <section id="agentes" class="section">
+            <div class="section-badge">Arquitectura</div>
+            <h2>Agentes y Subagentes</h2>
+            <p class="lead">
+                Kimi Work utiliza un modelo de <strong>agente principal con subagentes delegados</strong>. 
+                El agente principal puede lanzar subagentes especializados para tareas complejas, 
+                manteniendo el contexto limpio y organizado.
+            </p>
+
+            <h3>Tipos de subagentes</h3>
+            <div class="subagent-types">
+                <div class="subagent-card">
+                    <div class="subagent-header">
+                        <span class="subagent-type">coder</span>
+                        <span class="subagent-badge">Editable</span>
+                    </div>
+                    <h4>Subagente de Código</h4>
+                    <p>Para tareas de ingeniería de software: leer archivos, editar código, 
+                    ejecutar tests, refactorizar. Es el único tipo que puede modificar archivos.</p>
+                    <div class="subagent-tools">
+                        <span>Bash</span>
+                        <span>Read</span>
+                        <span>Edit</span>
+                        <span>Write</span>
+                        <span>Glob</span>
+                        <span>Grep</span>
+                    </div>
+                </div>
+                <div class="subagent-card">
+                    <div class="subagent-header">
+                        <span class="subagent-type">explore</span>
+                        <span class="subagent-badge">Solo lectura</span>
+                    </div>
+                    <h4>Subagente Explorador</h4>
+                    <p>Para investigar codebases rápidamente: buscar patrones, encontrar archivos, 
+                    responder preguntas sobre la estructura del código. Rápido y de solo lectura.</p>
+                    <div class="subagent-tools">
+                        <span>Bash</span>
+                        <span>Read</span>
+                        <span>Glob</span>
+                        <span>Grep</span>
+                    </div>
+                </div>
+                <div class="subagent-card">
+                    <div class="subagent-header">
+                        <span class="subagent-type">plan</span>
+                        <span class="subagent-badge">Solo lectura</span>
+                    </div>
+                    <h4>Subagente de Planificación</h4>
+                    <p>Para diseñar arquitecturas y planes de implementación antes de tocar código. 
+                    Identifica archivos clave y analiza trade-offs.</p>
+                    <div class="subagent-tools">
+                        <span>Read</span>
+                        <span>Glob</span>
+                        <span>Grep</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3>¿Cuándo delegar?</h3>
+            <div class="delegate-rules">
+                <div class="delegate-rule do">
+                    <div class="delegate-icon">✓</div>
+                    <div>
+                        <h4>Delegar cuando:</h4>
+                        <ul>
+                            <li>La tarea es sustancial y requiere múltiples pasos</li>
+                            <li>Necesitas explorar un codebase grande</li>
+                            <li>Quieres mantener tu contexto limpio</li>
+                            <li>La tarea puede ejecutarse en paralelo con otras</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="delegate-rule dont">
+                    <div class="delegate-icon">✗</div>
+                    <div>
+                        <h4>No delegar cuando:</h4>
+                        <ul>
+                            <li>La tarea es trivial (1-2 pasos)</li>
+                            <li>Ya conoces la ruta exacta del archivo</li>
+                            <li>Se requiere coordinación fina con el contexto actual</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Python -->
+        <section id="python" class="section">
+            <div class="section-badge">Desarrollo</div>
+            <h2>Entorno Python</h2>
+            <p class="lead">
+                Kimi Work incluye un <strong>runtime Python gestionado</strong> con bibliotecas 
+                científicas y de visualización preinstaladas. Ideal para análisis de datos, 
+                generación de gráficos y procesamiento de archivos.
+            </p>
+
+            <h3>Bibliotecas preinstaladas</h3>
+            <div class="python-libs">
+                <div class="lib-group">
+                    <h4>📊 Ciencia de Datos</h4>
+                    <div class="lib-tags">
+                        <span class="lib-tag">pandas</span>
+                        <span class="lib-tag">numpy</span>
+                        <span class="lib-tag">duckdb</span>
+                    </div>
+                </div>
+                <div class="lib-group">
+                    <h4>📈 Visualización</h4>
+                    <div class="lib-tags">
+                        <span class="lib-tag">matplotlib</span>
+                        <span class="lib-tag">seaborn</span>
+                        <span class="lib-tag">pillow</span>
+                    </div>
+                </div>
+                <div class="lib-group">
+                    <h4>📝 Documentos</h4>
+                    <div class="lib-tags">
+                        <span class="lib-tag">openpyxl</span>
+                        <span class="lib-tag">pypdf</span>
+                        <span class="lib-tag">reportlab</span>
+                        <span class="lib-tag">python-docx</span>
+                    </div>
+                </div>
+                <div class="lib-group">
+                    <h4>🌐 Web y Otros</h4>
+                    <div class="lib-tags">
+                        <span class="lib-tag">beautifulsoup4</span>
+                        <span class="lib-tag">jinja2</span>
+                        <span class="lib-tag">markdown-it-py</span>
+                        <span class="lib-tag">tabulate</span>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Ejecutar Python</h3>
+            <div class="python-modes">
+                <div class="python-mode">
+                    <h4>🖥️ Bash (uno a uno)</h4>
+                    <p>Para scripts que el usuario espera ver ejecutarse ahora. Escribe el script 
+                    en el workspace y ejecútalo con <code>python</code>.</p>
+                    <div class="code-block small">
+                        <pre><code># Para gráficos, usa daimon_runtime
+from daimon_runtime import setup_plot; setup_plot()
+fig.savefig('grafico.png', bbox_inches='tight')</code></pre>
+                    </div>
+                </div>
+                <div class="python-mode">
+                    <h4>⚙️ Blueprint Automation</h4>
+                    <p>Para tareas programadas o recurrentes. El código Python se ejecuta en segundo 
+                    plano y puede producir artefactos que alimentan widgets.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Seguridad -->
+        <section id="seguridad" class="section">
+            <div class="section-badge">Seguridad</div>
+            <h2>Seguridad y Privacidad</h2>
+            <p class="lead">
+                Kimi Work está diseñado como un entorno <strong>local-first</strong>. Tus datos 
+                permanecen en tu máquina y el agente opera bajo principios de privacidad y seguridad.
+            </p>
+
+            <div class="security-principles">
+                <div class="sec-principle">
+                    <div class="sec-icon">🏠</div>
+                    <h4>Local-first</h4>
+                    <p>Los archivos, memoria y sesiones se almacenan localmente. El workspace 
+                    predeterminado es <code>C:\Users\IGD\Dropbox\Copias de seguridad\Codex</code>.</p>
+                </div>
+                <div class="sec-principle">
+                    <div class="sec-icon">🔒</div>
+                    <h4>Protección de datos</h4>
+                    <p>Los archivos sensibles (<code>.env</code>, claves SSH, credenciales) están 
+                    protegidos y no se leen accidentalmente. No se exfiltran datos a terceros.</p>
+                </div>
+                <div class="sec-principle">
+                    <div class="sec-icon">🛡️</div>
+                    <h4>Workspace aislado</h4>
+                    <p>El agente opera dentro del directorio de trabajo. Para usar archivos externos, 
+                    deben copiarse al workspace primero.</p>
+                </div>
+                <div class="sec-principle">
+                    <div class="sec-icon">⚠️</div>
+                    <h4>Acciones seguras</h4>
+                    <p>Las acciones destructivas, irreversibles o que afecten a terceros requieren 
+                    confirmación explícita del usuario.</p>
+                </div>
+            </div>
+
+            <h3>Reglas de seguridad para el agente</h3>
+            <div class="security-rules">
+                <div class="sec-rule">
+                    <span class="sec-rule-icon">✓</span>
+                    <p>Confirmar antes de enviar mensajes a personas que no sean el propietario</p>
+                </div>
+                <div class="sec-rule">
+                    <span class="sec-rule-icon">✓</span>
+                    <p>No ejecutar comandos que requieran privilegios de administrador sin autorización</p>
+                </div>
+                <div class="sec-rule">
+                    <span class="sec-rule-icon">✓</span>
+                    <p>No modificar archivos fuera del workspace sin instrucción explícita</p>
+                </div>
+                <div class="sec-rule">
+                    <span class="sec-rule-icon">✓</span>
+                    <p>Reportar errores honestamente sin ocultar fallos</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Tips -->
+        <section id="tips" class="section">
+            <div class="section-badge">Consejos</div>
+            <h2>Consejos y Buenas Prácticas</h2>
+
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-number">01</div>
+                    <h4>Sé específico en tus solicitudes</h4>
+                    <p>Cuanto más detallado sea tu prompt, mejor será el resultado. Incluye formato 
+                    deseado, restricciones y contexto relevante.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">02</div>
+                    <h4>Usa rutas absolutas o relativas claras</h4>
+                    <p>Siempre especifica rutas completas cuando el contexto lo requiera. El agente 
+                    trabaja en el workspace actual por defecto.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">03</div>
+                    <h4>Prioriza Edit sobre Write</h4>
+                    <p>Para cambios incrementales, usa siempre Edit. Write es para archivos nuevos 
+                    o reemplazo total del contenido.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">04</div>
+                    <h4>Delega tareas complejas</h4>
+                    <p>Usa subagentes para explorar codebases grandes o tareas que requieren 
+                    múltiples pasos. Mantiene tu contexto limpio.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">05</div>
+                    <h4>Verifica información cambiante</h4>
+                    <p>Precios, horarios, noticias y estado de sistemas cambian. Usa web search 
+                    o herramientas específicas para verificar.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">06</div>
+                    <h4>Aprovecha las Skills</h4>
+                    <p>Antes de empezar una tarea, revisa las skills disponibles. Pueden ahorrarte 
+                    tiempo y garantizar calidad consistente.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">07</div>
+                    <h4>Programa en minutos off-peak</h4>
+                    <p>Para automatizaciones cron, evita minuto 0 y 30. Usa 7-23 o 37-53 para 
+                    reducir congestión.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">08</div>
+                    <h4>Guarda en memoria lo importante</h4>
+                    <p>Di explícitamente "recuerda esto" para preferencias, estilos de trabajo 
+                    o configuraciones que uses frecuentemente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: Glosario -->
+        <section id="glosario" class="section">
+            <div class="section-badge">Referencia</div>
+            <h2>Glosario</h2>
+            <p class="lead">Términos clave utilizados en Kimi Work y su significado.</p>
+
+            <div class="glossary">
+                <div class="glossary-item">
+                    <h4>Agente</h4>
+                    <p>Modelo de IA que percibe su entorno, toma decisiones y ejecuta acciones 
+                    para cumplir objetivos. En Kimi Work, el agente principal puede delegar 
+                    en subagentes.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Blueprint</h4>
+                    <p>Sistema de automatización de Kimi Work que incluye Automation, Widget, 
+                    Binding y Canvas.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Canvas / Dashboard</h4>
+                    <p>Superficie de visualización donde se organizan widgets en un layout 
+                    de cuadrícula o libre.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Cron Job / Tarea Programada</h4>
+                    <p>Automatización con ejecución <code>local_conversation</code> que se dispara 
+                    según una programación cron.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Harness</h4>
+                    <p>Contexto de sistema inyectado en cada turno que guía el comportamiento 
+                    del agente (reglas, habilidades, límites).</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>MCP (Model Context Protocol)</h4>
+                    <p>Protocolo que permite a los plugins exponer herramientas adicionales 
+                    al agente de forma estandarizada.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Skill</h4>
+                    <p>Procedimiento reutilizable definido en un archivo SKILL.md que extiende 
+                    las capacidades del agente para tareas específicas.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Slot</h4>
+                    <p>Entrada de datos de un Widget. Los slots reciben artefactos producidos 
+                    por Automations conectadas vía Binding.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Turno</h4>
+                    <p>Un intercambio completo en la conversación: mensaje del usuario + 
+                    respuesta del asistente.</p>
+                </div>
+                <div class="glossary-item">
+                    <h4>Widget Task</h4>
+                    <p>Cualquier automatización que no sea un cron job: tareas en background, 
+                    código Python, notificaciones, refresco de widgets.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="content-footer">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <span class="logo-icon">◆</span>
+                    <span>Kimi Work Manual</span>
+                </div>
+                <p>Documentación generada para el usuario de Kimi Work. Última actualización: julio 2026.</p>
+                <p class="footer-note">Este manual es un recurso vivo. Actualízalo según evolucionen las funcionalidades.</p>
+            </div>
+        </footer>
+
+        <!-- Back to Top -->
+        <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 15l-6-6-6 6"/>
+            </svg>
+        </button>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
